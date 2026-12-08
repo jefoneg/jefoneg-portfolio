@@ -3,3 +3,5 @@
 .client-work{margin-top:18px}.client-heading{display:flex;align-items:center;gap:10px;font-family:'Manrope',sans-serif;font-size:13px}.client-icon{display:block;width:40px;height:40px;flex:none;object-fit:contain;border-radius:7px}.client-work p{margin:8px 0 0 50px;color:#59645d;font-size:13px}
 .reveal-on-scroll{opacity:0;transform:translate3d(0,20px,0);transition:opacity 650ms cubic-bezier(.2,.7,.2,1),transform 650ms cubic-bezier(.2,.7,.2,1)}.reveal-on-scroll.is-visible{opacity:1;transform:translate3d(0,0,0)}.project-card.reveal-on-scroll.is-visible:hover{transform:translateY(-2px)}
 @media(prefers-reduced-motion:reduce){.reveal-on-scroll,.reveal-on-scroll.is-visible{opacity:1;transform:none;transition:none}}
+
+#contact .eyebrow{color:#fff8ea}.contact-email:hover{color:#fff8ea}
