@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f4f3ee"/>
+  <rect x="770" y="48" width="370" height="534" rx="6" fill="#17211d"/>
+  <circle cx="1098" cy="107" r="110" fill="none" stroke="#526259" stroke-width="1"/>
+  <circle cx="1098" cy="107" r="140" fill="none" stroke="#526259" stroke-opacity=".42" stroke-width="1"/>
+  <text x="78" y="94" fill="#17211d" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="800" letter-spacing="-2">JG<tspan fill="#176b52">.</tspan></text>
+  <text x="80" y="190" fill="#176b52" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="600" letter-spacing="3">SOFTWARE ENGINEER · FULL STACK</text>
+  <text x="72" y="300" fill="#17211d" font-family="Arial,Helvetica,sans-serif" font-size="92" font-weight="800" letter-spacing="-6">Jefone</text>
+  <text x="72" y="394" fill="#17211d" font-family="Arial,Helvetica,sans-serif" font-size="92" font-weight="800" letter-spacing="-6">Gorme</text>
+  <path d="M80 440h520" stroke="#d9dcd4" stroke-width="2"/>
+  <text x="80" y="492" fill="#176b52" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700">Software engineer &amp; IT instructor</text>
+  <text x="80" y="542" fill="#66716b" font-family="Arial,Helvetica,sans-serif" font-size="21">San Juan · Southern Leyte · Philippines</text>
+  <text x="805" y="200" fill="#f4f3ee" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" letter-spacing="3">BUILDING FOR THE WEB</text>
+  <text x="805" y="292" fill="#f4f3ee" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="800" letter-spacing="-2">Build.</text>
+  <text x="805" y="352" fill="#d6ed75" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="800" letter-spacing="-2">Teach.</text>
+  <text x="805" y="412" fill="#f4f3ee" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="800" letter-spacing="-2">Keep growing.</text>
+  <path d="M805 465h270" stroke="#526259" stroke-width="1"/>
+  <text x="805" y="515" fill="#b8c8bb" font-family="Arial,Helvetica,sans-serif" font-size="18">Angular · TypeScript · Full Stack</text>
+</svg>
