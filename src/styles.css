@@ -1,5 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
 @import 'tailwindcss';
 
-@theme { --color-bg: #fffaf3; --color-ink: #20232c; --color-green: #a84716; --color-lime: #ffea6c; --color-line: #f0d8c7; --font-sans: 'DM Sans', sans-serif; --font-display: 'Manrope', sans-serif; --font-mono: 'DM Mono', monospace; }
-html{scroll-behavior:smooth}body{margin:0;background:#fffaf3;color:#20232c;font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:hover{color:#a84716}
+@theme { --color-bg: #fff1e4; --color-ink: #2b2024; --color-green: #713b4b; --color-lime: #edbeca; --color-line: #edbeca; --font-sans: 'DM Sans', sans-serif; --font-display: 'Manrope', sans-serif; --font-mono: 'DM Mono', monospace; }
+html{scroll-behavior:smooth}body{margin:0;background:#fff1e4;color:#2b2024;font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:hover{color:#713b4b}
