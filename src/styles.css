@@ -1,0 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+@theme { --color-bg: #f4f3ee; --color-ink: #17211d; --color-green: #176b52; --color-lime: #d6ed75; --color-line: #d9dcd4; --font-sans: 'DM Sans', sans-serif; --font-display: 'Manrope', sans-serif; --font-mono: 'DM Mono', monospace; }
+html{scroll-behavior:smooth}body{margin:0;background:#f4f3ee;color:#17211d;font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:hover{color:#176b52}
